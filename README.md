@@ -361,6 +361,8 @@ Real-Time LIDAR-Based Urban Road and Sidewalk Detection for Autonomous Vehicles
 - [LidarKit](https://lidar-kit.com/) - Browser-based viewer and converter for LAS, LAZ, COPC and E57 that decodes files locally with WebAssembly (nothing is uploaded), with ground classification and DEM/orthophoto export.
 - [Dioramap Lab](https://github.com/FL-AntoineDurand/dioramap-lab) - C engine and browser lab for aerial LiDAR: LoD2 roof reconstruction that recovers laser-beam directions from scan angle and flight strip and uses them as "no roof here" evidence, plus streamed three.js scenes of real places built from IGN LiDAR HD.
   - [GitHub repository ![](https://img.shields.io/badge/github-black?style=flat-square&logo=github)](https://github.com/FL-AntoineDurand/dioramap-lab) ![](https://img.shields.io/github/stars/FL-AntoineDurand/dioramap-lab?color=yellow&style=flat-square&logo=github)
+- [Terrain Viewer](https://terrain-viewer.iconem.com/) - Browser app for airborne LiDAR terrain: hillshade, slope, local relief model, sky-view factor and contours on national LiDAR DEMs or your own COG, in 2D, 3D or globe, with DEM differencing and GeoTIFF export, all client-side.
+  - [GitHub repository ![](https://img.shields.io/badge/github-black?style=flat-square&logo=github)](https://github.com/Iconem/terrain-viewer) ![](https://img.shields.io/github/stars/Iconem/terrain-viewer?color=yellow&style=flat-square&logo=github)
 
 <img src="img/lidar02.svg" alt="LIDAR" />
 <img src="https://raw.githubusercontent.com/szenergy/awesome-lidar/refs/heads/main/img/cc0.svg" align="center" width="400" alt="CC0" />
