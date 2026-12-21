@@ -366,6 +366,8 @@ Real-Time LIDAR-Based Urban Road and Sidewalk Detection for Autonomous Vehicles
   - [GitHub repository ![](https://img.shields.io/badge/github-black?style=flat-square&logo=github)](https://github.com/FL-AntoineDurand/dioramap-lab) ![](https://img.shields.io/github/stars/FL-AntoineDurand/dioramap-lab?color=yellow&style=flat-square&logo=github)
 - [Terrain Viewer](https://terrain-viewer.iconem.com/) - Browser app for airborne LiDAR terrain: hillshade, slope, local relief model, sky-view factor and contours on national LiDAR DEMs or your own COG, in 2D, 3D or globe, with DEM differencing and GeoTIFF export, all client-side.
   - [GitHub repository ![](https://img.shields.io/badge/github-black?style=flat-square&logo=github)](https://github.com/Iconem/terrain-viewer) ![](https://img.shields.io/github/stars/Iconem/terrain-viewer?color=yellow&style=flat-square&logo=github)
+- [scan2city](https://ea6a.github.io/scan2city/) - Browser app and Rust CLI that turn airborne LiDAR and mobile-mapping scans into LoD2 city models coloured from the scan's photos, with snapping, measuring, terrain and survey tools, and IFC/CityGML/LandXML export.
+  - [GitHub repository ![](https://img.shields.io/badge/github-black?style=flat-square&logo=github)](https://github.com/eA6a/scan2city) ![](https://img.shields.io/github/stars/eA6a/scan2city?color=yellow&style=flat-square&logo=github)
 
 <img src="img/lidar02.svg" alt="LIDAR" />
 <img src="https://raw.githubusercontent.com/szenergy/awesome-lidar/refs/heads/main/img/cc0.svg" align="center" width="400" alt="CC0" />
