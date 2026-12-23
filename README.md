@@ -335,6 +335,7 @@ Real-Time LIDAR-Based Urban Road and Sidewalk Detection for Autonomous Vehicles
 - [Awesome AR ![](https://img.shields.io/badge/github-black?style=flat-square&logo=github)](https://github.com/danielcamposramos/awesome-ar#readme) ![](https://img.shields.io/github/stars/danielcamposramos/awesome-ar?color=yellow&style=flat-square&logo=github)
 
 ## Others
+- [LiDAR & Point Clouds Without ReCap Pro](https://openbuildstack.com/guides/lidar-point-clouds-without-recap-pro) - An educational guide to processing LiDAR point clouds with free and open-source tools, covering E57/LAS capture, CloudCompare cleanup, PDAL and Entwine indexing, and Potree browser viewing.
 - [CADground](https://github.com/flatlogic/cadground) - Open-source 3D agent harness for inspecting and measuring LiDAR point clouds, including E57 scans, and reconstructing editable CAD geometry with STEP export.
 - [ARHeadsetKit](https://github.com/philipturner/ARHeadsetKit) - Using $5 Google Cardboard to replicate Microsoft Hololens. Hosts the source code for research on [scene color reconstruction](https://github.com/philipturner/scene-color-reconstruction).
 - [Pointcloudprinter ![](https://img.shields.io/badge/github-black?style=flat-square&logo=github)](https://github.com/marian42/pointcloudprinter) ![](https://img.shields.io/github/stars/marian42/pointcloudprinter?color=yellow&style=flat-square&logo=github) - A tool to turn point cloud data from aerial lidar scans into solid meshes for 3D printing.
