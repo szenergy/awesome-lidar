@@ -1,6 +1,6 @@
 # Contribution Guidelines
-Contributions are very welcome, but please not that we are following the [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) guidelines. Please note that this project is released with a [Contributor Code of Conduct](https://github.com/sindresorhus/awesome/blob/main/code-of-conduct.md). By participating in this project you agree to abide by its terms.
-[Pull requests](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) are easy way to contribute.
+Contributions are very welcome, but please note that we are following the [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) guidelines. Please note that this project is released with a [Contributor Code of Conduct](https://github.com/sindresorhus/awesome/blob/main/code-of-conduct.md). By participating in this project you agree to abide by its terms.
+[Pull requests](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) are an easy way to contribute.
 
 ## What we accept
 
@@ -23,4 +23,4 @@ Additions on the list will be done by Pull Requests.
 - Create a pull request and wait for the reaction of the maintainer. We may ask you additional questions or you may need to make changes to your pull request.    
 - To reorder the list or for creating new categories please open an issue. After a discussion in the issue comments, we can decide on how to reorganize the list based on a pull request from you.     
 
-Further details on how do `Pull Requests` can be found in the official GitHub [documentation](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request).
+Further details on how to do `Pull Requests` can be found in the official GitHub [documentation](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request).
