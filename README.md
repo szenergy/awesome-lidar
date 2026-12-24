@@ -366,6 +366,8 @@ Real-Time LIDAR-Based Urban Road and Sidewalk Detection for Autonomous Vehicles
   - [GitHub repository ![](https://img.shields.io/badge/github-black?style=flat-square&logo=github)](https://github.com/FL-AntoineDurand/dioramap-lab) ![](https://img.shields.io/github/stars/FL-AntoineDurand/dioramap-lab?color=yellow&style=flat-square&logo=github)
 - [Terrain Viewer](https://terrain-viewer.iconem.com/) - Browser app for airborne LiDAR terrain: hillshade, slope, local relief model, sky-view factor and contours on national LiDAR DEMs or your own COG, in 2D, 3D or globe, with DEM differencing and GeoTIFF export, all client-side.
   - [GitHub repository ![](https://img.shields.io/badge/github-black?style=flat-square&logo=github)](https://github.com/Iconem/terrain-viewer) ![](https://img.shields.io/github/stars/Iconem/terrain-viewer?color=yellow&style=flat-square&logo=github)
+- [SLAM and AutoNav Console](https://github.com/Leonhart999/slam-autonav-console) - Browser-based ROS 2 Humble console for 3D LiDAR SLAM mapping (FAST-LIO2 / GLIM), rosbag2 playback, 2D/3D map inspection and offline loop optimization, Gazebo Fortress Nav2 navigation, and `evo` trajectory evaluation.
+  - [GitHub repository ![](https://img.shields.io/badge/github-black?style=flat-square&logo=github)](https://github.com/Leonhart999/slam-autonav-console) ![](https://img.shields.io/github/stars/Leonhart999/slam-autonav-console?color=yellow&style=flat-square&logo=github) ![](https://img.shields.io/badge/ROS-2-34aec5?style=flat-square&logo=ros)
 
 <img src="img/lidar02.svg" alt="LIDAR" />
 <img src="https://raw.githubusercontent.com/szenergy/awesome-lidar/refs/heads/main/img/cc0.svg" align="center" width="400" alt="CC0" />
